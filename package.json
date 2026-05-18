@@ -1,20 +1,16 @@
 {
-  "homepage": "https://brianesh.github.io/bunyore-girls",
-  "scripts": {
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist",
-    ...existing scripts
-  }}
-{
   "name": "bunyore-girls",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://brianesh.github.io/bunyore-girls",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^19.2.6",
